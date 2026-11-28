@@ -13,12 +13,11 @@ body.dark {
 }
 
 body {
-    font-family: 'Times New Roman', Times, serif;
+    font-family: 'DotGothic16', sans-serif;
     background-color: var(--fama-white);
     color: var(--fama-black);
     font-size: 1.25rem;
     font-weight: normal;
-    text-transform: lowercase;
     margin: 0;
     padding: 1rem;
     display: flex;
